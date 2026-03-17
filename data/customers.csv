@@ -1,0 +1,24 @@
+customer_id,first_name,last_name,email,age,city,join_date,loyalty_tier
+C001,Alice,Johnson,alice.j@email.com,34,New York,2022-03-15,Gold
+C002,Bob,Smith,bob.s@email.com,28,Houston,2023-01-10,Silver
+C003,Carol,Williams,carol.w@email.com,45,Chicago,2021-07-22,Platinum
+C004,David,Brown,david.b@email.com,31,Phoenix,2022-11-05,Silver
+C005,Eva,Jones,eva.j@email.com,27,Philadelphia,2023-05-18,Bronze
+C006,Frank,Garcia,frank.g@email.com,52,San Antonio,2021-02-28,Gold
+C007,Grace,Martinez,grace.m@email.com,39,San Diego,2022-08-14,Silver
+C008,Henry,Davis,henry.d@email.com,22,Dallas,2023-09-01,Bronze
+C009,Iris,Rodriguez,iris.r@email.com,47,San Jose,2020-12-09,Platinum
+C010,Jack,Wilson,jack.w@email.com,35,Austin,2022-04-20,Gold
+C011,Karen,Anderson,karen.a@email.com,29,Jacksonville,2023-03-07,Bronze
+C012,Leo,Thomas,leo.t@email.com,41,Fort Worth,2021-09-15,Silver
+C013,Mia,Taylor,mia.t@email.com,26,Columbus,2023-07-22,Bronze
+C014,Noah,Hernandez,noah.h@email.com,33,Charlotte,2022-06-11,Silver
+C015,Olivia,Moore,olivia.m@email.com,50,Indianapolis,2021-04-18,Platinum
+C016,Peter,Jackson,peter.j@email.com,38,San Francisco,2022-10-30,Gold
+C017,Quinn,White,quinn.w@email.com,24,Seattle,2023-11-15,Bronze
+C018,Rosa,Harris,rosa.h@email.com,44,Denver,2021-08-03,Gold
+C019,Sam,Clark,sam.c@email.com,30,Nashville,2022-12-19,Silver
+C020,Tina,Lewis,tina.l@email.com,36,Washington DC,2022-02-14,Gold
+C021,Uma,Robinson,uma.r@email.com,49,Las Vegas,2020-10-25,Platinum
+C022,Victor,Walker,victor.w@email.com,32,Louisville,2022-07-08,Silver
+C023,Wendy,Hall,wendy.h@email.com,55,Baltimore,2021-01-30,Platinum

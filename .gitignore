@@ -1,0 +1,15 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+*.egg-info/ 
+venv/ 
+.env 
+# Output files 
+output/ 
+logs/ 
+# Spark 
+derby.log 
+metastore_db/ 
+# IDE 
+.idea/ 
+.vscode/ 

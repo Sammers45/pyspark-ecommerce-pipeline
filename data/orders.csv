@@ -1,0 +1,51 @@
+order_id,customer_id,product_id,product_name,category,quantity,unit_price,order_date,status,region
+1001,C001,P101,Laptop Pro,Electronics,1,1299.99,2024-01-05,completed,North
+1002,C002,P102,Wireless Mouse,Electronics,2,29.99,2024-01-06,completed,South
+1003,C003,P201,Running Shoes,Apparel,1,89.99,2024-01-06,completed,East
+1004,C001,P301,Coffee Maker,Appliances,1,149.99,2024-01-07,returned,North
+1005,C004,P103,USB-C Hub,Electronics,3,49.99,2024-01-08,completed,West
+1006,C005,P202,Yoga Mat,Apparel,2,39.99,2024-01-09,completed,South
+1007,C002,P302,Air Purifier,Appliances,1,199.99,2024-01-10,completed,South
+1008,C006,P104,Mechanical Keyboard,Electronics,1,129.99,2024-01-11,pending,East
+1009,C007,P203,Denim Jacket,Apparel,1,79.99,2024-01-12,completed,West
+1010,C003,P303,Blender,Appliances,1,69.99,2024-01-13,completed,East
+1011,C008,P105,Smartphone,Electronics,1,899.99,2024-01-14,completed,North
+1012,C009,P204,Sports Shirt,Apparel,3,34.99,2024-01-15,completed,South
+1013,C010,P304,Microwave,Appliances,1,249.99,2024-01-16,completed,West
+1014,C001,P106,Tablet,Electronics,1,499.99,2024-01-17,completed,North
+1015,C004,P205,Winter Coat,Apparel,1,199.99,2024-01-18,returned,West
+1016,C011,P305,Vacuum Cleaner,Appliances,1,179.99,2024-01-19,completed,East
+1017,C005,P107,Smart Watch,Electronics,1,349.99,2024-01-20,completed,South
+1018,C012,P206,Sneakers,Apparel,2,79.99,2024-01-21,completed,North
+1019,C006,P306,Toaster Oven,Appliances,1,89.99,2024-01-22,completed,East
+1020,C013,P108,Headphones,Electronics,1,249.99,2024-01-23,completed,West
+1021,C007,P207,Hoodie,Apparel,2,59.99,2024-01-24,completed,West
+1022,C002,P307,Rice Cooker,Appliances,1,59.99,2024-01-25,completed,South
+1023,C014,P109,Monitor,Electronics,1,399.99,2024-01-26,completed,North
+1024,C008,P208,Leggings,Apparel,3,44.99,2024-01-27,completed,North
+1025,C015,P308,Dishwasher,Appliances,1,599.99,2024-01-28,completed,East
+1026,C009,P110,Gaming Chair,Electronics,1,299.99,2024-01-29,pending,South
+1027,C010,P209,T-Shirt Pack,Apparel,5,19.99,2024-01-30,completed,West
+1028,C003,P309,Food Processor,Appliances,1,129.99,2024-02-01,completed,East
+1029,C016,P111,Webcam,Electronics,1,99.99,2024-02-02,completed,North
+1030,C011,P210,Shorts,Apparel,4,24.99,2024-02-03,completed,East
+1031,C017,P310,Electric Kettle,Appliances,1,49.99,2024-02-04,completed,South
+1032,C001,P112,External SSD,Electronics,2,139.99,2024-02-05,completed,North
+1033,C012,P211,Swimwear,Apparel,2,54.99,2024-02-06,returned,North
+1034,C018,P311,Stand Mixer,Appliances,1,299.99,2024-02-07,completed,West
+1035,C013,P113,VR Headset,Electronics,1,499.99,2024-02-08,completed,West
+1036,C014,P212,Formal Shirt,Apparel,2,49.99,2024-02-09,completed,North
+1037,C004,P312,Air Fryer,Appliances,1,119.99,2024-02-10,completed,West
+1038,C019,P114,Drone,Electronics,1,799.99,2024-02-11,completed,South
+1039,C015,P213,Cargo Pants,Apparel,1,69.99,2024-02-12,completed,East
+1040,C005,P313,Pressure Cooker,Appliances,1,89.99,2024-02-13,completed,South
+1041,,P115,Power Bank,Electronics,2,39.99,2024-02-14,completed,North
+1042,C020,P214,Dress,Apparel,1,89.99,2024-02-15,completed,West
+1043,C006,P314,Coffee Grinder,Appliances,1,79.99,2024-02-16,completed,East
+1044,C021,P116,Router,Electronics,1,149.99,2024-02-17,completed,North
+1045,C007,P215,Blazer,Apparel,1,149.99,2024-02-18,completed,West
+1046,C008,P315,Slow Cooker,Appliances,1,59.99,2024-02-19,completed,North
+1047,C022,P117,Smart Speaker,Electronics,2,129.99,2024-02-20,completed,South
+1048,C009,P216,Jeans,Apparel,2,64.99,2024-02-21,completed,South
+1049,C010,P316,Hand Mixer,Appliances,1,39.99,2024-02-22,completed,West
+1050,C023,P118,DSLR Camera,Electronics,1,1199.99,2024-02-23,completed,East
